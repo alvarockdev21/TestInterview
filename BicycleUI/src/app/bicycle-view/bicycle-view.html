@@ -1,0 +1,8 @@
+<p>bicycle-view works!</p>
+<ul>
+  @for (bicycle of data; track bicycle.id) {
+    <li>{{ bicycle.name }}</li>
+  } @empty {
+    <li>No bicycles found.</li>
+  }
+</ul>
